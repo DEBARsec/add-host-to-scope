@@ -1,4 +1,4 @@
-package example.contextmenu;
+package burp;
 
 import java.awt.Component;
 import java.util.ArrayList;
